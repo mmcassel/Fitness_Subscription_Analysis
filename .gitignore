@@ -1,0 +1,10 @@
+# Database (rebuilt by the SQL notebook)
+*.db
+
+# Jupyter and VS Code housekeeping
+.ipynb_checkpoints/
+.vscode/
+
+# Personal working files
+CLAUDE.md
+practice.py
